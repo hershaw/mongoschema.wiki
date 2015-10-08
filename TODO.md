@@ -1,0 +1,2 @@
+- make error messages better
+  - when you have use the list or dict functionality in the schema incorrectly, raise an exception saying so
